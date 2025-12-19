@@ -1,0 +1,74 @@
+[
+  {
+    "Id": 1,
+    "title": "E-Commerce Platform",
+    "description": "A modern e-commerce platform with seamless checkout and inventory management",
+    "image": "https://images.unsplash.com/photo-1661956602116-aa6865609028?w=800&q=80",
+    "category": "Web Development",
+    "technologies": ["React", "Node.js", "MongoDB", "Stripe"],
+    "link": "https://example.com/ecommerce"
+  },
+  {
+    "Id": 2,
+    "title": "Mobile Banking App",
+    "description": "Secure mobile banking application with real-time transaction tracking",
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80",
+    "category": "Mobile App",
+    "technologies": ["React Native", "Firebase", "Redux"],
+    "link": "https://example.com/banking"
+  },
+  {
+    "Id": 3,
+    "title": "Analytics Dashboard",
+    "description": "Comprehensive analytics dashboard with real-time data visualization",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "category": "Data Visualization",
+    "technologies": ["Vue.js", "D3.js", "Python", "PostgreSQL"],
+    "link": "https://example.com/analytics"
+  },
+  {
+    "Id": 4,
+    "title": "Social Media Platform",
+    "description": "Community-driven social platform with rich media sharing capabilities",
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80",
+    "category": "Web Development",
+    "technologies": ["Next.js", "GraphQL", "AWS", "Redis"],
+    "link": "https://example.com/social"
+  },
+  {
+    "Id": 5,
+    "title": "Fitness Tracking App",
+    "description": "Personal fitness tracker with workout plans and nutrition monitoring",
+    "image": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=800&q=80",
+    "category": "Mobile App",
+    "technologies": ["Flutter", "Firebase", "Machine Learning"],
+    "link": "https://example.com/fitness"
+  },
+  {
+    "Id": 6,
+    "title": "Real Estate Portal",
+    "description": "Property listing and management portal with virtual tour capabilities",
+    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+    "category": "Web Development",
+    "technologies": ["React", "Three.js", "Express", "MySQL"],
+    "link": "https://example.com/realestate"
+  },
+  {
+    "Id": 7,
+    "title": "Learning Management System",
+    "description": "Educational platform with interactive courses and progress tracking",
+    "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&q=80",
+    "category": "Education Tech",
+    "technologies": ["Angular", "Django", "WebRTC", "Docker"],
+    "link": "https://example.com/lms"
+  },
+  {
+    "Id": 8,
+    "title": "Healthcare Management",
+    "description": "Patient management system with appointment scheduling and records",
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
+    "category": "Healthcare",
+    "technologies": ["React", "Node.js", "MongoDB", "HIPAA"],
+    "link": "https://example.com/healthcare"
+  }
+]

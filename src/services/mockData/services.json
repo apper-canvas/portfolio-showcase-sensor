@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "icon": "Code2",
+    "title": "Web Development",
+    "description": "Building responsive, modern web applications with cutting-edge technologies and best practices for optimal performance"
+  },
+  {
+    "Id": 2,
+    "icon": "Smartphone",
+    "title": "Mobile Development",
+    "description": "Creating native and cross-platform mobile applications that deliver exceptional user experiences on iOS and Android"
+  },
+  {
+    "Id": 3,
+    "icon": "Palette",
+    "title": "UI/UX Design",
+    "description": "Crafting intuitive, beautiful interfaces that prioritize user experience and drive engagement through thoughtful design"
+  },
+  {
+    "Id": 4,
+    "icon": "BarChart3",
+    "title": "Data Analytics",
+    "description": "Transforming complex data into actionable insights through visualization and advanced analytics techniques"
+  }
+]
